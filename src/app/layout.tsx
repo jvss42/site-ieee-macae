@@ -21,15 +21,28 @@ export const metadata: Metadata = {
   description: SITE_CONFIG.tagline,
 };
 
+const themeInitScript = `
+  try {
+    var saved = localStorage.getItem("ieee-theme");
+    var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.classList.toggle("dark", dark);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  } catch (e) {}
+`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-black text-zinc-100 antialiased">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
+      <body className="flex min-h-full flex-col antialiased">
         <Header />
-        <main className="flex-1 min-h-[70vh]">{children}</main>
+        <main className="min-h-[70vh] flex-1">{children}</main>
         <Footer />
       </body>
     </html>
