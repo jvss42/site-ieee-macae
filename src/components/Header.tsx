@@ -39,7 +39,7 @@ export function Header() {
           <img
             src={withBasePath(SITE_CONFIG.logo.src)}
             alt={SITE_CONFIG.logo.alt}
-            className="h-6 w-auto dark:invert"
+            className="h-6 w-auto"
           />
           <span className="text-sm font-semibold tracking-wide text-[var(--text-main)]">
             {SITE_CONFIG.name}

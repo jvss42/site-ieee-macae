@@ -39,7 +39,7 @@ export const SITE_CONFIG = {
   copyrightHolder: "IEEE IFF Macaé",
   copyrightStartYear: 2026,
   logo: {
-    src: "/next.svg",
+    src: "ieee-logo.png",
     alt: "Logo IEEE IFF Macaé",
   },
   deployments: {

@@ -14,7 +14,7 @@ export default function HomePage() {
             <img
               src={withBasePath(SITE_CONFIG.logo.src)}
               alt={SITE_CONFIG.logo.alt}
-              className="h-12 w-auto invert"
+              className="h-16 w-auto rounded-full"
             />
           </div>
           <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
