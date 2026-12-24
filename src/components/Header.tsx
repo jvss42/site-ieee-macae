@@ -7,7 +7,7 @@ function isExternalUrl(href: string): boolean {
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--surface)]/95 backdrop-blur">
+    <header className="border-b border-[var(--border-subtle)] bg-[var(--surface)]/95 backdrop-blur">
       <div className="border-b border-[var(--border-subtle)] bg-[#003b5c] text-slate-100">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs">
           <span>{SITE_CONFIG.institution}</span>

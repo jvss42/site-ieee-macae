@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+import { HeaderVisibility } from "@/components/HeaderVisibility";
+
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_CONFIG } from "@/data/site";
@@ -41,9 +43,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="flex min-h-full flex-col antialiased">
-        <Header />
-        <main className="min-h-[70vh] flex-1">{children}</main>
-        <Footer />
+	<HeaderVisibility>
+	  <Header />
+	</HeaderVisibility>
+	<main className="min-h-[70vh] flex-1">{children}</main>
+	<Footer />
       </body>
     </html>
   );

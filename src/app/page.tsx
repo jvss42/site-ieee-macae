@@ -5,7 +5,7 @@ export default function HomePage() {
   return (
     <div className="space-y-16 pb-16">
       {/* Tempo 1: abertura limpa (logo + instituição + IEEE) */}
-      <section className="flex min-h-[82vh] flex-col items-center justify-center bg-gradient-to-b from-[#003b5c] via-[#00629b] to-[#002840] px-4 text-center text-white">
+      <section className="relative flex min-h-[88vh] flex-col items-center justify-center bg-gradient-to-b from-[#003b5c] via-[#00629b] to-[#002840] px-4 text-center text-white">
         <div className="mx-auto max-w-3xl space-y-6">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-200">
             {SITE_CONFIG.institution}
@@ -32,6 +32,7 @@ export default function HomePage() {
             </a>
           </div>
         </div>
+	<div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
       </section>
 
       {/* Tempo 2: conteúdo institucional ao rolar */}
