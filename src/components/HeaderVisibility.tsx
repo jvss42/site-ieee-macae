@@ -7,16 +7,19 @@ interface HeaderVisibilityProps {
 }
 
 export function HeaderVisibility({ children }: HeaderVisibilityProps) {
+  const [hasHero, setHasHero] = useState(false);
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
     const sentinel = document.getElementById("hero-sentinel");
 
-    // Em rotas internas (sem abertura em tela cheia), o cabeçalho fica sempre visível.
     if (!sentinel) {
+      setHasHero(false);
       setVisible(true);
       return;
     }
+
+    setHasHero(true);
 
     const updateFromScroll = () => {
       const rect = sentinel.getBoundingClientRect();
@@ -43,14 +46,13 @@ export function HeaderVisibility({ children }: HeaderVisibilityProps) {
     };
   }, []);
 
+  const positionClass = hasHero ? "fixed top-0 inset-x-0 z-40" : "sticky top-0 z-40";
+  const visibilityClass = visible
+    ? "translate-y-0 opacity-100 pointer-events-auto"
+    : "-translate-y-full opacity-0 pointer-events-none";
+
   return (
-    <div
-      className={`sticky top-0 z-40 transition-all duration-300 ${
-        visible
-          ? "translate-y-0 opacity-100 pointer-events-auto"
-          : "-translate-y-full opacity-0 pointer-events-none"
-      }`}
-    >
+    <div className={`${positionClass} transition-all duration-300 ${visibilityClass}`}>
       {children}
     </div>
   );

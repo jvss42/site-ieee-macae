@@ -3,36 +3,36 @@ import { MVP_ROUTES, SITE_CONFIG, withBasePath } from "@/data/site";
 
 export default function HomePage() {
   return (
-    <div className="space-y-16 pb-16">
-      {/* Tempo 1: abertura limpa (logo + instituição + IEEE) */}
-      <section className="relative flex min-h-[88vh] flex-col items-center justify-center bg-gradient-to-b from-[#003b5c] via-[#00629b] to-[#002840] px-4 text-center text-white">
+    <div className="pb-16">
+      <section className="relative flex min-h-screen flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
         <div className="mx-auto max-w-3xl space-y-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-200">
-            {SITE_CONFIG.institution}
-          </p>
           <div className="flex items-center justify-center">
             <img
               src={withBasePath(SITE_CONFIG.logo.src)}
               alt={SITE_CONFIG.logo.alt}
-              className="h-16 w-auto rounded-full"
+              className="h-20 w-auto rounded-full"
             />
           </div>
           <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
             {SITE_CONFIG.name}
           </h1>
-          <p className="mx-auto max-w-2xl text-base text-sky-100 md:text-lg">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-100">
+            {SITE_CONFIG.institution}
+          </p>
+          <p className="mx-auto max-w-2xl text-base text-sky-100/90 md:text-lg">
             {SITE_CONFIG.tagline}
           </p>
-          <div className="pt-4">
+          <div className="pt-6">
             <a
               href="#inicio-conteudo"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur transition hover:bg-white/20"
+              aria-label="Rolar para o portal"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
             >
-              Rolar para o portal ↓
+              ↓
             </a>
           </div>
         </div>
-	<div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
+        <div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
       </section>
 
       {/* Tempo 2: conteúdo institucional ao rolar */}
