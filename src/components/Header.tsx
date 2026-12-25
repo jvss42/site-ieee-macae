@@ -8,7 +8,7 @@ export function Header() {
   const [lang, setLang] = useState<"pt" | "en">("pt");
 
   return (
-    <header className="border-b border-[var(--border-subtle)] bg-[var(--surface)]/95 backdrop-blur">
+    <header className="border-b border-[var(--border-subtle)] bg-[var(--surface)]">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3">
         <a href={withBasePath("/")} className="flex items-center gap-3 shrink-0">
           <img
