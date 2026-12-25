@@ -1,10 +1,12 @@
 import { ABOUT_CONTENT } from "@/data/about";
 import { MVP_ROUTES, SITE_CONFIG, withBasePath } from "@/data/site";
+import { HeaderVisibility } from "@/components/HeaderVisibility";
+import { Header } from "@/components/Header";
 
 export default function HomePage() {
   return (
     <div className="pb-16">
-      <section className="relative flex min-h-screen flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
+      <section className="relative flex min-h-[88svh] flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
         <div className="mx-auto max-w-3xl space-y-6">
           <div className="flex items-center justify-center">
             <img
@@ -35,8 +37,12 @@ export default function HomePage() {
         <div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
       </section>
 
+      <HeaderVisibility>
+ 	<Header />
+      </HeaderVisibility>
+
       {/* Tempo 2: conteúdo institucional ao rolar */}
-      <div id="inicio-conteudo" className="mx-auto max-w-6xl space-y-16 px-4">
+      <div id="inicio-conteudo" className="mx-auto max-w-6xl space-y-16 px-4 pt-12">
         <section className="grid gap-4 md:grid-cols-3">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6">
             <h2 className="text-sm font-semibold uppercase tracking-wider text-[#00629b] dark:text-sky-300">
