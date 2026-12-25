@@ -12,7 +12,7 @@ export default function HomePage() {
             <img
               src={withBasePath(SITE_CONFIG.logo.src)}
               alt={SITE_CONFIG.logo.alt}
-              className="h-24 w-auto rounded-full"
+	      className="h-28 w-28 rounded-full object-cover md:h-32 md:w-32"
             />
           </div>
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
@@ -22,25 +22,30 @@ export default function HomePage() {
           <p className="text-xl font-medium text-slate-200 md:text-2xl">
             IEEE Student Branch
           </p>
-          <div className="pt-6">
-            <a
-              href="#inicio-conteudo"
-              aria-label="Rolar para o portal"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
-            >
-              ↓
-            </a>
-          </div>
-        </div>
-        <div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
+        <div>
+
+        <a
+          href="#inicio-conteudo"
+          aria-label="Rolar para o portal"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
+        >
+          ↓
+        </a>
+
+        </div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
       </section>
 
       <HeaderVisibility>
  	<Header />
       </HeaderVisibility>
 
-      {/* Tempo 2: conteúdo institucional ao rolar */}
-      <div id="inicio-conteudo" className="mx-auto max-w-6xl space-y-16 px-4 pt-12">
+      <div 
+	id="inicio-conteudo"
+	className="mx-auto max-w-6xl scroll-mt-24 space-y-16 px-4 pt-12"
+      >
+	{/* Missão, Visão, Valores e rotas */}
+      </div>
+
         <section className="grid gap-4 md:grid-cols-3">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6">
             <h2 className="text-sm font-semibold uppercase tracking-wider text-[#00629b] dark:text-sky-300">
