@@ -27,7 +27,7 @@ export default function HomePage() {
         <a
           href="#inicio-conteudo"
           aria-label="Rolar para o portal"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
+          className="absolute bottom-8 left-1/2 inline-flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
         >
           ↓
         </a>
@@ -41,7 +41,7 @@ export default function HomePage() {
 
       <div 
 	id="inicio-conteudo"
-	className="mx-auto max-w-6xl scroll-mt-24 space-y-16 px-4 pt-12"
+	className="mx-auto max-w-6xl scroll-mt-20 space-y-16 px-4 pt-6"
       >
 	{/* Missão, Visão, Valores e rotas */}
         <section className="grid gap-4 md:grid-cols-3">
