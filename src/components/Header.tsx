@@ -7,6 +7,24 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 export function Header() {
   const [lang, setLang] = useState<"pt" | "en">("pt");
 
+  
+  const handleNavClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    const clean = href.replace(/^.*#/, "#");
+    if (href === "/" || href.endsWith("/")) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    if (clean.startsWith("#")) {
+      e.preventDefault();
+      const id = clean.slice(1);
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <header className="border-b border-[var(--border-subtle)] bg-[var(--surface)]">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3">
@@ -27,6 +45,7 @@ export function Header() {
               <a
                 key={item.href}
                 href={withBasePath(item.href)}
+                  onClick={(e) => handleNavClick(e, item.href)}
                 className="text-[var(--text-muted)] transition hover:text-[#00629b] dark:hover:text-sky-300"
               >
                 {item.label}

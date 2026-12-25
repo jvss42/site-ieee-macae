@@ -1,3 +1,5 @@
+"use client";
+
 import {
   FOOTER_NAV,
   SITE_CONFIG,
@@ -7,6 +9,24 @@ import {
 } from "@/data/site";
 
 export function Footer() {
+  
+  const handleNavClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    const clean = href.replace(/^.*#/, "#");
+    if (href === "/" || href.endsWith("/")) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    if (clean.startsWith("#")) {
+      e.preventDefault();
+      const id = clean.slice(1);
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <footer className="border-t border-zinc-800 bg-zinc-950 text-zinc-400">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
@@ -25,6 +45,7 @@ export function Footer() {
               <li key={item.href}>
                 <a
                   href={withBasePath(item.href)}
+                  onClick={(e) => handleNavClick(e, item.href)}
                   className="transition hover:text-white"
                 >
                   {item.label}
