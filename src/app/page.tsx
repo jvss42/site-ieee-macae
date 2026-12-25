@@ -1,3 +1,5 @@
+"use client";
+
 import { ABOUT_CONTENT } from "@/data/about";
 import { MVP_ROUTES, SITE_CONFIG, withBasePath } from "@/data/site";
 import { HeaderVisibility } from "@/components/HeaderVisibility";
@@ -25,7 +27,7 @@ export default function HomePage() {
         </div>
 
         <a
-          href="#inicio-conteudo"
+          href="#" onClick={(e) => { e.preventDefault(); document.getElementById("inicio-conteudo")?.scrollIntoView({ behavior: "smooth" }); }}
           aria-label="Rolar para o portal"
           className="absolute bottom-8 left-1/2 inline-flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full border border-white/40 text-lg text-white transition hover:bg-white/15"
         >
@@ -119,7 +121,29 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6 md:flex md:items-center md:justify-between md:gap-6">
+        
+      <section id="sobre" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Sobre</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">História, missão e organização do IEEE IFF Macaé.</p>
+      </section>
+      <section id="portfolio" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Portfólio</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">Projetos técnicos, equipes e entregas do capítulo.</p>
+      </section>
+      <section id="processo-seletivo" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Processo Seletivo</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">Etapas, requisitos e cronograma para novos membros.</p>
+      </section>
+      <section id="eventos" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Eventos</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">Palestras, workshops, hackathons e calendário.</p>
+      </section>
+      <section id="produtos" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Produtos</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">Materiais, kits e iniciativas institucionais.</p>
+      </section>
+
+      <section className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6 md:flex md:items-center md:justify-between md:gap-6">
           <div>
             <h2 className="text-lg font-semibold text-[var(--text-main)]">
               Contato institucional
