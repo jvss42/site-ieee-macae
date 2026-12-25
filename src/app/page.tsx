@@ -46,7 +46,6 @@ export default function HomePage() {
 	{/* Missão, Visão, Valores e rotas */}
       </div>
 
-        <section className="grid gap-4 md:grid-cols-3">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6">
             <h2 className="text-sm font-semibold uppercase tracking-wider text-[#00629b] dark:text-sky-300">
               Missão
