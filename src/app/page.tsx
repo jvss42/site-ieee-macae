@@ -82,15 +82,10 @@ export default function HomePage() {
                 Explore o capítulo
               </h2>
               <p className="mt-1 text-sm text-[var(--text-muted)]">
-                Rotas estáticas do MVP conectadas aos arquivos em src/data.
+                
               </p>
             </div>
-            <a
-              href={withBasePath("#processo-seletivo")}
-              className="rounded-lg bg-[#00629b] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#004c78]"
-            >
-              Processo Seletivo
-            </a>
+            
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -141,6 +136,19 @@ export default function HomePage() {
       <section id="produtos" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
         <h2 className="text-2xl font-bold text-[var(--text-main)]">Produtos</h2>
         <p className="mt-2 text-sm text-[var(--text-muted)]">Materiais, kits e iniciativas institucionais.</p>
+      </section>
+
+            <section id="membros" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
+        <h2 className="text-2xl font-bold text-[var(--text-main)]">Membros</h2>
+        <p className="mt-2 text-sm text-[var(--text-muted)]">
+          Diretoria, coordenadores e integrantes ativos do IEEE IFF Macaé.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-4">
+            <h3 className="font-semibold text-[var(--text-main)]">Nome do Membro</h3>
+            <p className="mt-1 text-xs text-[var(--text-muted)]">Cargo / Equipe</p>
+          </article>
+        </div>
       </section>
 
       <section className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6 md:flex md:items-center md:justify-between md:gap-6">
