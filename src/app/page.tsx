@@ -22,7 +22,7 @@ export default function HomePage() {
           <p className="text-xl font-medium text-slate-200 md:text-2xl">
             IEEE Student Branch
           </p>
-        <div>
+        </div>
 
         <a
           href="#inicio-conteudo"
@@ -32,7 +32,7 @@ export default function HomePage() {
           ↓
         </a>
 
-        </div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
+        <div id="hero-sentinel" className="pointer-events-none absolute bottom-0 h-px w-full" />
       </section>
 
       <HeaderVisibility>
@@ -44,8 +44,7 @@ export default function HomePage() {
 	className="mx-auto max-w-6xl scroll-mt-24 space-y-16 px-4 pt-12"
       >
 	{/* Missão, Visão, Valores e rotas */}
-      </div>
-
+        <section className="grid gap-4 md:grid-cols-3">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-6">
             <h2 className="text-sm font-semibold uppercase tracking-wider text-[#00629b] dark:text-sky-300">
               Missão
