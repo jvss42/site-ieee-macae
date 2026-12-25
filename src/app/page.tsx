@@ -6,23 +6,20 @@ import { Header } from "@/components/Header";
 export default function HomePage() {
   return (
     <div className="pb-16">
-      <section className="relative flex min-h-svh flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
-        <div className="mx-auto max-w-3xl space-y-6">
+      <section className="relative flex min-h-svh flex-col items-center justify-center bg-[#0d2240] px-4 text-center text-white">
+        <div className="mx-auto max-w-3xl space-y-4">
           <div className="flex items-center justify-center">
             <img
               src={withBasePath(SITE_CONFIG.logo.src)}
               alt={SITE_CONFIG.logo.alt}
-              className="h-20 w-auto rounded-full"
+              className="h-24 w-auto rounded-full"
             />
           </div>
-          <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
-            {SITE_CONFIG.name}
+          <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
+            Instituto Federal Fluminense — Campus Macaé
           </h1>
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-100">
-            {SITE_CONFIG.institution}
-          </p>
-          <p className="mx-auto max-w-2xl text-base text-sky-100/90 md:text-lg">
-            {SITE_CONFIG.tagline}
+          <p className="text-xl font-medium text-slate-200 md:text-2xl">
+            IEEE Student Branch
           </p>
           <div className="pt-6">
             <a
