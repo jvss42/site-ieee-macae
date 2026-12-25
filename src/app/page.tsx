@@ -16,7 +16,8 @@ export default function HomePage() {
             />
           </div>
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
-            Instituto Federal Fluminense — Campus Macaé
+            Instituto Federal Fluminense
+	    Campus Macaé
           </h1>
           <p className="text-xl font-medium text-slate-200 md:text-2xl">
             IEEE Student Branch
