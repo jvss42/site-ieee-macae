@@ -75,46 +75,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="space-y-6">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="text-2xl font-semibold text-[var(--text-main)]">
-                Explore o capítulo
-              </h2>
-              <p className="mt-1 text-sm text-[var(--text-muted)]">
-                
-              </p>
-            </div>
-            
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {MVP_ROUTES.map((route) => (
-              <a
-                key={route.slug}
-                href={withBasePath(route.slug)}
-                className="group flex flex-col justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-5 transition hover:border-[#00629b]"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="text-lg font-semibold text-[var(--text-main)] group-hover:text-[#00629b] dark:group-hover:text-sky-300">
-                      {route.title}
-                    </h3>
-                    <span className="rounded-full border border-[var(--border-subtle)] px-2 py-0.5 text-[11px] text-[var(--text-muted)]">
-                      {route.status === "ativo" ? "Ativo" : "Em construção"}
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">
-                    {route.description}
-                  </p>
-                </div>
-                <span className="mt-4 text-xs font-medium text-[#00629b] dark:text-sky-300">
-                  Acessar →
-                </span>
-              </a>
-            ))}
-          </div>
-        </section>
 
         
       <section id="sobre" className="scroll-mt-14 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface)] p-6">
