@@ -41,7 +41,7 @@ export default function HomePage() {
 
       <div 
 	id="inicio-conteudo"
-	className="mx-auto max-w-6xl scroll-mt-20 space-y-16 px-4 pt-6"
+	className="mx-auto max-w-6xl scroll-mt-16 space-y-16 px-4 pt-0"
       >
 	{/* Missão, Visão, Valores e rotas */}
         <section className="grid gap-4 md:grid-cols-3">
