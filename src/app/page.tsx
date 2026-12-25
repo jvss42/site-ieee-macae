@@ -6,7 +6,7 @@ import { Header } from "@/components/Header";
 export default function HomePage() {
   return (
     <div className="pb-16">
-      <section className="relative flex min-h-[88svh] flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
+      <section className="relative flex min-h-svh flex-col items-center justify-center bg-[#00629b] px-4 text-center text-white">
         <div className="mx-auto max-w-3xl space-y-6">
           <div className="flex items-center justify-center">
             <img
