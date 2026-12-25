@@ -49,26 +49,26 @@ export const SITE_CONFIG = {
 } as const;
 
 export const META_NAV: NavItem[] = [
-  { label: "IFF Macaé", href: "/sobre/" },
+  { label: "IFF Macaé", href: "#sobre" },
   { label: "GitHub Pages", href: SITE_CONFIG.deployments.githubPages },
   { label: "GitLab Pages", href: SITE_CONFIG.deployments.gitlabPages },
 ];
 
 export const PRIMARY_NAV: NavItem[] = [
   { label: "Início", href: "/" },
-  { label: "Sobre", href: "/sobre/" },
-  { label: "Portfólio", href: "/portfolio/" },
-  { label: "Processo Seletivo", href: "/processo-seletivo/" },
-  { label: "Eventos", href: "/eventos/" },
-  { label: "Produtos", href: "/produtos/" },
+  { label: "Sobre", href: "#sobre" },
+  { label: "Portfólio", href: "#portfolio" },
+  { label: "Processo Seletivo", href: "#processo-seletivo" },
+  { label: "Eventos", href: "#eventos" },
+  { label: "Produtos", href: "#produtos" },
 ];
 
 export const FOOTER_NAV: NavItem[] = [
-  { label: "Sobre", href: "/sobre/" },
-  { label: "Portfólio", href: "/portfolio/" },
-  { label: "Processo Seletivo", href: "/processo-seletivo/" },
-  { label: "Eventos", href: "/eventos/" },
-  { label: "Produtos", href: "/produtos/" },
+  { label: "Sobre", href: "#sobre" },
+  { label: "Portfólio", href: "#portfolio" },
+  { label: "Processo Seletivo", href: "#processo-seletivo" },
+  { label: "Eventos", href: "#eventos" },
+  { label: "Produtos", href: "#produtos" },
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -79,31 +79,31 @@ export const SOCIAL_LINKS: SocialLink[] = [
 
 export const MVP_ROUTES: RouteSummary[] = [
   {
-    slug: "/sobre/",
+    slug: "#sobre",
     title: "Sobre",
     description: "História, missão e organização do IEEE IFF Macaé.",
     status: "em-construcao",
   },
   {
-    slug: "/portfolio/",
+    slug: "#portfolio",
     title: "Portfólio",
     description: "Projetos técnicos, equipes e entregas do capítulo.",
     status: "em-construcao",
   },
   {
-    slug: "/processo-seletivo/",
+    slug: "#processo-seletivo",
     title: "Processo Seletivo",
     description: "Etapas, requisitos e cronograma para novos membros.",
     status: "em-construcao",
   },
   {
-    slug: "/eventos/",
+    slug: "#eventos",
     title: "Eventos",
     description: "Palestras, workshops, hackathons e calendário.",
     status: "em-construcao",
   },
   {
-    slug: "/produtos/",
+    slug: "#produtos",
     title: "Produtos",
     description: "Materiais, kits e iniciativas institucionais.",
     status: "em-construcao",

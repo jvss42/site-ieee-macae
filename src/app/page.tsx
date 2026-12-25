@@ -84,7 +84,7 @@ export default function HomePage() {
               </p>
             </div>
             <a
-              href={withBasePath("/processo-seletivo/")}
+              href={withBasePath("#processo-seletivo")}
               className="rounded-lg bg-[#00629b] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#004c78]"
             >
               Processo Seletivo
